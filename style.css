@@ -1,0 +1,181 @@
+/* 全体 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f9fc;
+    font-family: sans-serif;
+    color: #222;
+}
+
+/* ヘッダー */
+header {
+    padding: 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+h2 {
+    margin: 0 0 25px;
+    font-size: 22px;
+}
+
+/* 各エリア共通 */
+.input-area,
+#result-area,
+#history-area {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+/* ラベル */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* 入力フォーム */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1px solid #105cf1;
+    border-color: #105cf1;
+}
+
+/* ボタン共通 */
+button {
+    padding: 8px 20px;
+    border: 1px solid #105cf1;
+    border-radius: 6px;
+    background: #fff;
+    color: #105cf1;
+    cursor: pointer;
+}
+
+/* 青色のボタン */
+#generate-btn,
+.view-btn {
+    background: #105cf1;
+    color: #fff;
+}
+
+#generate-btn:hover,
+.view-btn:hover {
+    background: #0849c7;
+}
+
+/* 求人票作成ボタン */
+#generate-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#generate-btn:disabled {
+    background: #999;
+    border-color: #999;
+    cursor: not-allowed;
+}
+
+/* 結果表示 */
+#result-area {
+    display: none;
+}
+
+#copy-btn {
+    display: block;
+    margin: 0 0 15px auto;
+}
+
+#result {
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 履歴のスクロール */
+#history {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* 履歴 */
+.history-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-item p {
+    margin: 5px 0;
+}
+
+.history-company {
+    font-weight: bold;
+}
+
+.history-date {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.delete-btn {
+    color: #d33;
+    border-color: #d33;
+}
+
+/* フッター */
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 960px) {
+    .input-area,
+    #result-area,
+    #history-area {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    #result {
+        padding: 15px;
+    }
+}
